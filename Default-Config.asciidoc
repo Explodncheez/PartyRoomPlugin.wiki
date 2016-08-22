@@ -1,4 +1,4 @@
-{{{{{{#
+++#
 #                                                              
 #  THIS FIRST PART IS JUST AN EXAMPLE AND WON'T DO ANYTHING!!  
 #           (You can delete this part if you want)             
@@ -92,4 +92,4 @@ debug: false
 # If you want to blacklist nothing, use 'global-blacklist: {}'.
 # Blacklists for individual chests follow the same format.
 global-blacklist: {}
-party-chests: {}}}}}}}
+party-chests: {}++
