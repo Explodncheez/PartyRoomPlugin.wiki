@@ -82,7 +82,7 @@ debug: false
 
 # Blacklist format:
 # global-blacklist:
-#   MATERIAL,DATA: (Leaving off the ",data" causes ALL data to be blacklisted for that item!)
+#   MATERIAL,DATA: (you can leave off the ",DATA" if 0)
 #     - name
 #     - name
 #
