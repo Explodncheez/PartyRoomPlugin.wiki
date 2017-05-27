@@ -106,9 +106,10 @@ debug: false
 # Blacklists for individual chests follow the same format.
 global-blacklist: {}
 messages:
-  warn-deposit: '§c§lWARNING: §fAnything you put in this chest §c§lCANNOT §fbe taken out!!'
+  warn-deposit: '&c&lWARNING: &fAnything you put in this chest &c&lCANNOT &fbe taken out!!'
   attempt-withdraw-fail: 'You can''t take items out of Party Chests!'
   attempt-deposit-fail: 'You do not have permission to deposit items!'
+  attempt-deposit-cancelled: 'This item may not be deposited!'
   attempt-blacklist-fail: 'This item may not be deposited here!'
   attempt-blacklist-success: 'WARN: that item is blacklisted!'
   not-enabled: 'This Party Chest is not enabled.'
@@ -121,8 +122,8 @@ messages:
   not-filled-enough: 'This Party needs at least %VAR% chest-slots filled to begin!'
   #
   # %VAR% = cost
-  attempt-pay-success: 'You pay §e%VAR% §rand start the Drop Party!' 
+  attempt-pay-success: 'You pay &e%VAR% &rand start the Drop Party!' 
   #
   # %VAR% = cost
-  attempt-pay-fail: '§cNot enough money! §fThis costs §e%VAR%§f!'
+  attempt-pay-fail: '&cNot enough money! &fThis costs &e%VAR%&f!'
 party-chests: {}</code></pre>
